@@ -11,3 +11,18 @@ function getComputerChoice() {
             return "scissors";
     }
 }
+
+function getHumanChoice() {
+    const humanChoice = prompt("Rock, Paper or Scissors?").toLowerCase();
+    switch (humanChoice) {
+        case "rock":
+            return "rock";
+
+        case "paper":
+            return "paper";
+
+        case "scissors":
+            return "scissors";
+    }
+}
+
