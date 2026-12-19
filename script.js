@@ -13,7 +13,7 @@ function getComputerChoice() {
 }
 
 function getHumanChoice() {
-    const humanChoice = prompt("Rock, Paper or Scissors?").toLowerCase();
+    const humanChoice = prompt("Choose rock, paper or scissors:").toLowerCase();
     switch (humanChoice) {
         case "rock":
             return "rock";
@@ -23,6 +23,9 @@ function getHumanChoice() {
 
         case "scissors":
             return "scissors";
+
+        default:
+            return "Invalid choice!";
     }
 }
 
