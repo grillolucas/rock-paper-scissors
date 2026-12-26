@@ -49,10 +49,6 @@ function playGame() {
         }
     }
 
-    for (let i = 1; i <= 5; i++) {
-        console.log(playRound(getHumanChoice(), getComputerChoice()));
-    }
-
     if (humanScore > computerScore) {
         return `Congratulations! You won the game! Final score: ${humanScore} - ${computerScore}`;
     } else if (computerScore > humanScore) {
